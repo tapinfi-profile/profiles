@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Profile – Responsive</title>
+
+<style>
+:root {
+  --primary: #EF673F;           /* brand color */
+  --bg-light: #f8caca;          /* desktop background */
+  --text-dark: #333;
+  --card-radius: 20px;
+  --shadow: 0 4px 12px rgba(0,0,0,0.1);
+  --font: 'Segoe UI', sans-serif;
+}
+
+/* --------- Base & Reset --------- */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font);
+  color: var(--text-dark);
+  background: #fff;
+}
+
+/* --------- Card --------- */
+.profile-card {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  border-radius: 0;               /* mobile flush */
+  overflow: hidden;
+}
+
+/* Header */
+.header {
+  background: var(--bg-light);
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+.header img.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--primary);
+  object-fit: cover;
+}
+.header h2 {
+  margin: 12px 0 4px;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.header p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Contact Items */
+.contact { padding: 20px; }
+.contact .item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+.contact .item a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Add Contact Button */
+.add-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  padding: 14px;
+  margin: 0 20px 20px;
+  border-radius: 12px;
+}
+
+/* Sections */
+.section {
+  padding: 0 20px 20px;
+}
+.section h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+.section p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Portfolio link */
+.portfolio {
+  display: flex;
+  align-items: center;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+}
+
+/* Social Icons */
+.social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+}
+.social a img {
+  width: 36px;
+  height: 36px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #444;
+  margin: 10px 0 20px;
+}
+.footer span { color: var(--primary); }
+
+/* --------- Larger Screens --------- */
+@media (min-width: 600px) {
+  body {
+    background: var(--bg-light);  /* show pink bg only for wider screens */
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+  }
+  .profile-card {
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+  }
+  .header img.avatar {
+    width: 120px;
+    height: 120px;
+  }
+  .header h2 { font-size: 1.6rem; }
+}
+
+@media (min-width: 900px) {
+  .profile-card { max-width: 420px; }
+}
+</style>
+</head>
+<body>
+
+<div class="profile-card">
+  <div class="header">
+    <img src="Profile.png" alt="Profile Avatar" class="avatar">
+    <h2>Anisha Agarwal</h2>
+    <p>Founder & Stylist at Studio Allspice</p>
+  
+
+  <div class="contact">
+    <div class="item">
+      <span>9588948479</span>
+      <a href="tel:+919588948479">Call</a>
+    </div>
+    <div class="item">
+      <span>studioallspice.in@gmail.com</span>
+      <a href="mailto:studioallspice.in@gmail.com">Email</a>
+    </div>
+  </div>
+  </div>
+
+ 
+  <div class="section">
+    <h3>About Priya Gupta</h3>
+    <p>A multi-set studio for rentals, all types of photo and video shoots, workshops and styling. Get end-to-end support or customisation along with the space!</p>
+  </div>
+
+  <div class="section">
+    <h3>Company’s Portfolio</h3>
+    <a href="https://firebasestorage.googleapis.com/v0/b/tapinfi-web-23914.firebasestorage.app/o/User'sDocs%2FAnishaAgarwal%2FStudio%20Allspice.pdf?alt=media&token=57937225-c8db-473e-a9b8-658d0485a513" class="portfolio">Company Brochure</a>
+  </div>
+
+  <div class="section">
+    <h3>Social Links</h3>
+    <div class="social">
+      <a href="https://maps.app.goo.gl/fYkemZ1Gg8SfJJJm6?g_st=com.google.maps.preview.copy"><img src="Location.png" alt="Location"></a>
+      <a href="https://www.instagram.com/studioallspice?igsh=MTk0bmZrOXR1NDE0MA%3D%3D&utm_source=qr"><img src="Instagram.png" alt="Instagram"></a>
+      <a href="https://studioallspice.com/"><img src="World-wide-web.png" alt="Website"></a>
+    </div>
+  </div>
+
+  <div class="footer">
+    Powered by : <span>Tapinfi Solutions Pvt Ltd</span>
+  </div>
+</div>
+
+</body>
+</html>
